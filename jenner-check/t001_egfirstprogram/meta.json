@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_egfirstprogram",
+  "source_file": "EGFirstProgram.sas",
+  "source_blob_sha": "736b8ca2d73f8124c7eec514a75ab075893e5153",
+  "source_commit": "8cb9c7a1c3983e2e2128f01676c11c3040937dbb",
+  "tier": "real_data",
+  "notes": "PROC PRINT on sashelp.cars; uses built-in SAS dataset, no external data needed, no edits required"
+}

@@ -1,0 +1,5 @@
+
+  Obs  MAKE      MODEL   TYPE  ORIGIN  DRIVETRAIN   MSRP  INVOICE  ENGINESIZE  CYLINDERS  HORSEPOWER  MPG_CITY  MPG_HIGHWAY  WEIGHT  WHEELBASE  LENGTH
+-----  ----  ---------  -----  ------  ----------  -----  -------  ----------  ---------  ----------  --------  -----------  ------  ---------  ------
+    1  BMW   325Ci 2dr  Sedan  Europe  Rear        30795    28245         2.5          6         184        20           29    3197        107     176
+    2  BMW   X5 4.4i    SUV    Europe  All         52195    48690         4.4          8         325        16           22    4824        111     184

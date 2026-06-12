@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_firstprogram_bmw",
+  "source_file": "FirstProgram.sas",
+  "source_blob_sha": "55f96aa0acee8eab9748fe704c2f9f3bdc4558ae",
+  "source_commit": "8cb9c7a1c3983e2e2128f01676c11c3040937dbb",
+  "tier": "real_data",
+  "notes": "PROC PRINT on sashelp.cars filtered by make=BMW; WHERE clause moved inside PROC step (was misplaced after RUN in original); uses built-in SAS dataset, no external data needed"
+}
